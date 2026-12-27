@@ -1,0 +1,9 @@
+node_modules/
+.env
+backend/.env
+mcp-server/.env
+backend/data/store.json
+backend/data/store.json.tmp
+frontend/dist/
+*.log
+.DS_Store

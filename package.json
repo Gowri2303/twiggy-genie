@@ -1,0 +1,16 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "description": "Twiggy Genie — order food from any AI assistant over MCP",
+  "scripts": {
+    "start:backend": "npm --prefix backend start",
+    "start:mcp": "npm --prefix mcp-server start",
+    "start:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:guardrails": "node evals/guardrail_tests.js",
+    "eval": "node evals/run_evals.js"
+  },
+  "keywords": ["mcp", "ai-agent", "food-ordering", "twiggy-genie"],
+  "license": "ISC",
+  "type": "commonjs"
+}
